@@ -1,0 +1,42 @@
+site_name: 开放果壳 · 国科大本科生知识社区
+site_description: 国科大本科生开源知识社区：四年经验、保研分享、选课攻略、活动记录
+repo_url: https://github.com/openguoke/OpenGuoke
+repo_name: openguoke/OpenGuoke
+
+theme:
+  name: material
+  language: zh
+  font:
+    text: Noto Sans SC
+    code: JetBrains Mono
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: blue
+      accent: light blue
+      toggle:
+        icon: material/weather-night
+        name: 切换到深色模式
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: blue
+      accent: light blue
+      toggle:
+        icon: material/weather-sunny
+        name: 切换到浅色模式
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - search.highlight
+    - search.share
+    - content.action.view
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - toc:
+      permalink: true
+
+copyright: © 2026 OpenGuoke 团队 · 本站文章采用 CC BY-SA 4.0 协议
